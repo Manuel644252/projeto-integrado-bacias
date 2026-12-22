@@ -1,0 +1,23 @@
+# Dados pesados: nao vao para o Git
+*.tif
+*.tiff
+*.sdat
+*.sgrd
+*.sgrd.*
+*.mgrd
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.aux.xml
+*.tfw
+*.qgz
+*.qgs
+*.qgz~
+__pycache__/
+*.pyc
+.venv/
+.env
+credenciais*
