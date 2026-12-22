@@ -10,7 +10,7 @@ Objetivo: construir um indicador morfometrico composto que explique o tempo de r
 - `scripts/`: canal principal e indicadores morfometricos (Python, corre na consola do QGIS)
 - `data/exutorios.csv`: coordenadas dos exutorios e areas de referencia
 - `docs/metodologia.md`: passos, ferramentas e decisoes em aberto
-- `resultados/`: resumo de validacao e CSVs de indicadores por bacia
+- `resultados/`: `resumo_indicadores.md` (tabela e leitura por bacia), `indicadores_resumo.csv`, resumo de validacao e CSVs de indicadores por bacia
 
 Os rasters (MDT, flowacc, etc.) nao estao no repositorio por serem pesados (ver `.gitignore`).
 
